@@ -4,6 +4,7 @@ import codeNovaImg from "../assets/images/codenova_img.png";
 import keullagImg from "../assets/images/climb_img.png";
 // import storeBookImg from "../assets/images/storeBook.png";
 import ecoFundiaImg from "../assets/images/ecofundia_img.png";
+import amlImg from "../assets/images/aml_card.png";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import { A11y, Pagination } from "swiper/modules";
@@ -13,6 +14,17 @@ import "swiper/css/pagination";
 const ProjectList = () => {
 
   const pjts = [
+    {
+      title: "자금세탁 모니터링 시스템",
+      content: "GNN 기반 자금세탁 의심 거래 모니터링 시스템",
+      img: amlImg,
+      team : 5,
+      tools: ["AWS", "Docker Compose", "Nginx", "GitHub Actions", "PostgreSQL"],
+      myFunc: ["PM", "인프라 구축", "배포 자동화", "외부 GPU 연동"],
+      date: "2026.08.01 ~ 2026.12.11 (진행 중)",
+      info: "금융기관의 거래 데이터를 분석해 자금세탁 의심 거래를 탐지하고 조회하는 모니터링 시스템",
+      path: "/aml",
+    },
     {
       title: "에코펀디아",
       content: "친환경 크라우드 펀딩 플랫폼",

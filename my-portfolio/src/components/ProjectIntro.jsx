@@ -1,9 +1,9 @@
 import { Award, BarChart3, Calendar, Github, UserCog, Users, Youtube } from "lucide-react";
 
-const ProjectIntro = ({ title, period, role, contribution, tech, awards = [], github, video, responsibilities, children }) => {
+const ProjectIntro = ({ title, period, team = "6인 프로젝트", role, contribution, tech, awards = [], github, video, responsibilities, children }) => {
   const facts = [
     { label: "개발 기간", value: period, icon: Calendar },
-    { label: "팀 구성", value: "6인 프로젝트", icon: Users },
+    { label: "팀 구성", value: team, icon: Users },
     { label: "담당 역할", value: role, icon: UserCog },
     { label: "기여도", value: contribution, icon: BarChart3 },
   ];
@@ -36,7 +36,7 @@ const ProjectIntro = ({ title, period, role, contribution, tech, awards = [], gi
           )}
           <div className="project-intro__links">
             <a href={github} target="_blank" rel="noopener noreferrer"><Github size={18} aria-hidden="true" />GitHub<span className="sr-only"> (새 탭)</span></a>
-            <a href={video} target="_blank" rel="noopener noreferrer"><Youtube size={19} aria-hidden="true" />시연 영상<span className="sr-only"> (새 탭)</span></a>
+            {video && <a href={video} target="_blank" rel="noopener noreferrer"><Youtube size={19} aria-hidden="true" />시연 영상<span className="sr-only"> (새 탭)</span></a>}
           </div>
         </div>
         <div className="project-intro__visual">{children}</div>

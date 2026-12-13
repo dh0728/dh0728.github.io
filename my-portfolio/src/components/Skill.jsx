@@ -9,6 +9,12 @@ import Java from '../assets/images/Java.png';
 import Spring from '../assets/images/Spring.png';
 import Django from '../assets/images/Django.png';
 import Docker from '../assets/images/Docker.png';
+import SpringBoot from '../assets/images/Spring_Boot.png';
+import Hibernate from '../assets/images/Hibernate.png';
+import PostgreSQL from '../assets/images/PostgreSQL.png';
+import AWS from '../assets/images/AWS.png';
+import Nginx from '../assets/images/Nginx.png';
+import GitHubActions from '../assets/images/GitHub_Actions.png';
 import MySQL from '../assets/images/MySQL.png';
 import MongoDB from '../assets/images/MongoDB.png';
 import Redis from '../assets/images/Redis.png';
@@ -25,26 +31,35 @@ import GitLabImg from '../assets/images/GitLab.png';
 
 const Skill = () => {
   const lang = [
-    { name: 'Java', icon: Java },
     { name: 'Python', icon: Python },
+    { name: 'Java', icon: Java },
     { name: 'JavaScript', icon: JavaScript },
   ];
 
   const backendTools = [
-    { name: 'Spring', icon: Spring },
+    { name: 'Spring Boot', icon: SpringBoot },
+    { name: 'Spring Cloud', icon: Spring },
+    { name: 'JPA', icon: Hibernate },
     { name: 'Django', icon: Django },
-    { name: 'Docker', icon: Docker },
   ];
 
   const dbTools = [
     { name: 'MySQL', icon: MySQL },
+    { name: 'PostgreSQL', icon: PostgreSQL },
     { name: 'MongoDB', icon: MongoDB },
     { name: 'Redis', icon: Redis },
   ];
 
+  const infraTools = [
+    { name: 'AWS', icon: AWS },
+    { name: 'Docker Compose', icon: Docker },
+    { name: 'Nginx', icon: Nginx },
+    { name: 'GitHub Actions', icon: GitHubActions },
+  ];
+
   const frontendTools = [
     { name: 'React', icon: ReactImg },
-    { name: 'Tailwind', icon: Tailwind },
+    { name: 'Tailwind CSS', icon: Tailwind },
     { name: 'HTML5', icon: HTML5 },
     { name: 'CSS3', icon: CSS3 },
     { name: 'Vue.js', icon: Vue },
@@ -62,6 +77,7 @@ const Skill = () => {
     { title: "개발 언어", list: lang },
     { title: "BE Tools", list: backendTools },
     { title: "DB Tools", list: dbTools },
+    { title: "Infra", list: infraTools },
     { title: "FE Tools", list: frontendTools },
     { title: "개발 도구", list: devTools }
   ];

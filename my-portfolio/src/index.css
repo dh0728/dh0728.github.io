@@ -337,6 +337,26 @@ body {
   .review-growth__path .review-flow-node > span { flex-basis: 100%; }
 }
 
+/* Troubleshooting cases: problem -> cause -> fix -> verification. */
+.project-trouble { color: #172b4d; overflow-wrap: anywhere; word-break: keep-all; }
+.project-trouble__intro h3 { font-size: clamp(22px, 2.2vw, 30px); font-weight: 750; line-height: 1.4; letter-spacing: -0.04em; }
+.project-trouble__intro > p:last-child { margin-top: 12px; color: #526174; font-size: 15px; line-height: 1.8; }
+.project-trouble__cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); margin-top: 32px; }
+.project-trouble__cases > li { min-width: 0; padding: 24px; border: 1px solid #dce6f2; border-radius: 20px; background: #f6f8fc; }
+.project-trouble__title { display: flex; align-items: baseline; gap: 12px; }
+.project-trouble__title > span { flex-shrink: 0; color: #2563eb; font-size: 12px; font-weight: 700; }
+.project-trouble__title h4 { font-size: 18px; font-weight: 700; line-height: 1.5; }
+.project-trouble__cases dl { display: grid; gap: 10px; margin-top: 18px; }
+.project-trouble__cases dl > div { display: grid; grid-template-columns: 76px minmax(0, 1fr); align-items: baseline; gap: 12px; padding: 12px 14px; border: 1px solid #dce6f2; border-radius: 12px; background: #fff; }
+.project-trouble__cases dt { color: #2563eb; font-size: 12px; font-weight: 700; }
+.project-trouble__cases dd { color: #526174; font-size: 14px; line-height: 1.75; }
+
+@media (max-width: 767px) {
+  .project-trouble__cases { grid-template-columns: minmax(0, 1fr); }
+  .project-trouble__cases > li { padding: 18px; }
+  .project-trouble__cases dl > div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     scroll-behavior: auto !important;

@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import logoImg from "../assets/images/logo.png";
 
-const sectionLabels = { singleMode: "SINGLE MODE", codeReview: "CODE REVIEW", msa: "MSA", chating: "OPEN CHATTING", api: "API" };
+const sectionLabels = { singleMode: "SINGLE MODE", codeReview: "CODE REVIEW", msa: "MSA", chating: "OPEN CHATTING", api: "API", infra: "INFRASTRUCTURE", cicd: "CI/CD", database: "DATABASE & CONFIG", gpu: "GPU INTEGRATION", troubleshooting: "TROUBLESHOOTING" };
 
 const ProjectHeader = ({ onMoveToSection, sections = [] }) => {
   const [showDropdown, setShowDropdown] = useState(false);

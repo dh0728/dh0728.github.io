@@ -24,10 +24,10 @@ const Career = () => {
         { date: "2026.05 ~ 현재" , content: "인공지능사관학교 7기 AI금융 부트캠프 참여 중"},
         { date: "2024.07 ~ 2025.06" , content: "삼성 청년 SW 아카데미 12기 수료"},
         // { date: "2024.02 ~ 2024.06" , content: "디지털스마트부산아카데미 SW전문인재양성 웹 개발 과정 수료"},
-        // { date: "2018.03 ~ 2024.02" , content: "부경대학교 스마트헬스케어학부/의공학전공 졸업"},
-        // { date: "2015.03 ~ 2018.02" , content: "울산 학성고등학교 졸업"},
-        { date: "2018.03 ~ 2024.02" , content: "OO대학교 스마트헬스케어학부/의공학전공 졸업"},
-        { date: "2015.03 ~ 2018.02" , content: "OO OO고등학교 졸업"},
+        { date: "2018.03 ~ 2024.02" , content: "부경대학교 스마트헬스케어학부/의공학전공 졸업"},
+        { date: "2015.03 ~ 2018.02" , content: "울산 학성고등학교 졸업"},
+        // { date: "2018.03 ~ 2024.02" , content: "OO대학교 스마트헬스케어학부/의공학전공 졸업"},
+        // { date: "2015.03 ~ 2018.02" , content: "OO OO고등학교 졸업"},
     ];
 
     const awards = [
@@ -41,7 +41,9 @@ const Career = () => {
     ]
 
     const qualifications = [
+        { date: "2026.10" , content: "AICE Basic"},
         { date: "2026.09" , content: "AWS Certified Solutions Architect - Associate"},
+        { date: "2026.08" , content: "이스트인공지능전문가 초급"},
         { date: "2026.07" , content: "NAVER Cloud Platform Certified Professional"},
         { date: "2026.06" , content: "NAVER Cloud Platform Certified Associate"},
         { date: "2025.12" , content: "정보처리기사"},
